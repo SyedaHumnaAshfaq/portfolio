@@ -2,7 +2,7 @@
 
 Personal portfolio website of Syeda Humna Ashfaq, full stack software engineer.
 
-Live site: https://humna-ashfaq.vercel.app
+Live site: https://humna-ashfaq-sooty.vercel.app
 
 ## About the code
 
